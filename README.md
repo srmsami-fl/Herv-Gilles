@@ -4,7 +4,6 @@ Premium multi-page portfolio website for **Hervé Gilles**, French music compose
 
 > Designed & developed by **SRM卝SAMIヅ**
 
-
 ---
 
 ## 1. Overview
