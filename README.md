@@ -94,7 +94,7 @@ Awards, events, testimonials, timeline steps and some article details are **demo
 3. Site goes live at `https://USERNAME.github.io/REPO/`.
 
 ## 11. Moving to a premium server
-Upload all files to `public_html` (or web root) via FTP/cPanel. No build step or database required. Add SSL (HTTPS) and update `og:` meta tags with the final domain.
+Upload all files to `public_html` (or web root) via FTP/cPanel. No build step or database required. Add SSL (HTTPS) and update `og:` meta tags with the final domain
 
 ## 12. Credits
 - Developer: **SRM卝SAMIヅ** (credited in HTML comments in head, header, hero and footer, and in the footer bottom line)
